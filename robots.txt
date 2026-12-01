@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://autoseleccion.vilanovailageltru.info/sitemap.xml
