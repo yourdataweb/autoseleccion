@@ -1,6 +1,6 @@
 # Auto Seleccion
 
-> Taller a Avinguda d'Eduard Toldrà, 50, Vilanova i la Geltrú. Auto Seleccion, amb atenció directa i telèfon de contacte.
+> Taller a Avinguda d'Eduard Toldrà, 50, , Vilanova i la Geltrú. Auto Seleccion, amb atenció directa i telèfon de contacte.
 
 Taller · Vilanova i la Geltrú.
 
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://autoseleccion.vilanovailageltru.info/) — default
-- [Español](https://autoseleccion.vilanovailageltru.info/es/)
-- [English](https://autoseleccion.vilanovailageltru.info/en/)
+- [Català](https://auto-seleccion.vilanovailageltru.info/) — default
+- [Español](https://auto-seleccion.vilanovailageltru.info/es/)
+- [English](https://auto-seleccion.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://autoseleccion.vilanovailageltru.info
-- Sitemap: https://autoseleccion.vilanovailageltru.info/sitemap.xml
+- Home: https://auto-seleccion.vilanovailageltru.info
+- Sitemap: https://auto-seleccion.vilanovailageltru.info/sitemap.xml
